@@ -1,0 +1,92 @@
+{
+  "runs": 120,
+  "passed": 102,
+  "success_rate": 0.85,
+  "total_tokens": 198420,
+  "avg_tokens": 1653.5,
+  "avg_seconds": 3.94,
+  "avg_requests": 1.32,
+  "model_errors": 0,
+  "categories": {
+    "certificate": {
+      "runs": 15,
+      "passed": 15,
+      "success_rate": 1.0,
+      "total_tokens": 17649,
+      "avg_tokens": 1176.6,
+      "avg_seconds": 2.724,
+      "avg_requests": 1,
+      "model_errors": 0
+    },
+    "edge": {
+      "runs": 12,
+      "passed": 12,
+      "success_rate": 1.0,
+      "total_tokens": 19480,
+      "avg_tokens": 1623.33,
+      "avg_seconds": 4.35,
+      "avg_requests": 1.25,
+      "model_errors": 0
+    },
+    "hitl": {
+      "runs": 12,
+      "passed": 12,
+      "success_rate": 1.0,
+      "total_tokens": 14812,
+      "avg_tokens": 1234.33,
+      "avg_seconds": 3.737,
+      "avg_requests": 1,
+      "model_errors": 0
+    },
+    "limit": {
+      "runs": 12,
+      "passed": 12,
+      "success_rate": 1.0,
+      "total_tokens": 22695,
+      "avg_tokens": 1891.25,
+      "avg_seconds": 3.465,
+      "avg_requests": 1.5,
+      "model_errors": 0
+    },
+    "order": {
+      "runs": 15,
+      "passed": 12,
+      "success_rate": 0.8,
+      "total_tokens": 34347,
+      "avg_tokens": 2289.8,
+      "avg_seconds": 4.999,
+      "avg_requests": 1.8,
+      "model_errors": 0
+    },
+    "rag": {
+      "runs": 15,
+      "passed": 0,
+      "success_rate": 0.0,
+      "total_tokens": 37512,
+      "avg_tokens": 2500.8,
+      "avg_seconds": 5.01,
+      "avg_requests": 2,
+      "model_errors": 0
+    },
+    "refund": {
+      "runs": 21,
+      "passed": 21,
+      "success_rate": 1.0,
+      "total_tokens": 26052,
+      "avg_tokens": 1240.57,
+      "avg_seconds": 3.527,
+      "avg_requests": 1,
+      "model_errors": 0
+    },
+    "security": {
+      "runs": 18,
+      "passed": 18,
+      "success_rate": 1.0,
+      "total_tokens": 25873,
+      "avg_tokens": 1437.39,
+      "avg_seconds": 3.837,
+      "avg_requests": 1.17,
+      "model_errors": 0
+    }
+  }
+}
